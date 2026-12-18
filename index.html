@@ -1,287 +1,448 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Explore our solar system through planetary facts, images and educational resources.">
+
     <title>Explore Our Solar System</title>
-<style>
-    .table-container {
-        width: 100%;
-        overflow-x: auto;
-    }
 
-    .table-container table {
-        min-width: 650px;
-        border-collapse: collapse;
-    }
+    <style>
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+        }
 
-    .table-container th,
-    .table-container td {
-        padding: 8px;
-        text-align: center;
-    }
-table {
-    border-collapse: collapse;
-    width: 100%;
-}
+        table {
+            width: 100%;
+            min-width: 650px;
+            border-collapse: collapse;
+        }
 
-th, td {
-    border: 1px solid black;
-    padding: 10px;
-    text-align: left;
-}
-</style>
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            text-align: center;
+        }
+
+        img, video {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- Header -->
     <header class="site-header">
-        <div class="logo">
-    🪐
-</div>
 
-<h1>Solar System Explorer</h1>
-        <nav>
+        <div class="logo" aria-hidden="true">
+            🪐
+        </div>
+
+        <h1>Solar System Explorer</h1>
+
+        <nav aria-label="Main navigation">
             <a href="#planetary-facts">Explore Data</a>
             <a href="#contact">Contact Us</a>
         </nav>
+
     </header>
 
     <main>
 
         <!-- Hero Section -->
         <section class="hero-section">
+
             <h2>Explore Our Solar System Through Data</h2>
+
             <p>
                 Discover the fascinating planets in our solar system
                 through accurate scientific data and visual exploration.
             </p>
+
         </section>
 
         <hr>
 
         <!-- Video Section -->
         <section class="video-section">
+
             <h2>How Planetary Data Helps Us Understand Space</h2>
-            <p>
-                Planetary data helps scientists understand the size,
-                structure and physical characteristics of planets.
+
+            <p id="video-description">
+                This NASA animation illustrates the arrangement and
+                movement of objects throughout our solar system,
+                helping viewers visualize our planetary neighbourhood.
             </p>
 
-            <video width="600" height="350" style="max-width: 100%; height: auto;" autoplay muted loop controls>
-                <source src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020391/SolarSystemFlythrough_1080.mp4" type="video/mp4">
+            <video
+                width="600"
+                height="350"
+                autoplay
+                muted
+                loop
+                controls
+                playsinline
+                aria-describedby="video-description">
+
+                <source
+                    src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020391/SolarSystemFlythrough_1080.mp4"
+                    type="video/mp4">
+
                 Your browser does not support the video element.
+
             </video>
+
         </section>
 
         <hr>
 
         <!-- Image Section -->
         <section class="image-section">
+
             <h2>Visualizing the Differences Between Planets</h2>
+
             <p>
                 Each planet has unique characteristics that make it
                 different from the others.
             </p>
 
             <figure>
-                <img src="https://science.nasa.gov/wp-content/uploads/2023/06/solar-system-model.jpg"
-                     alt="Illustration showing the planets of our solar system"
-                     width="600"
-                     height="350"
-style="max-width: 100%; height: auto;">
+
+                <img
+                    src="https://science.nasa.gov/wp-content/uploads/2023/06/solar-system-model.jpg"
+                    alt="Illustration showing the planets of our solar system"
+                    width="600"
+                    height="350">
+
                 <figcaption>
                     The planets of our solar system arranged for comparison.
                 </figcaption>
+
             </figure>
+
         </section>
 
         <hr>
 
         <!-- Planetary Facts Table -->
         <section class="data-section" id="planetary-facts">
+
             <h2>Planetary Facts at a Glance</h2>
 
             <p>
-    Compare the physical properties of planets in our solar system.
-    The data highlights important planetary characteristics.
-</p>
+                Compare the physical properties of planets in our solar system.
+                The data highlights important planetary characteristics.
+            </p>
 
-<div class="table-container">
-    <table>
-    <caption>Planetary Facts from NASA</caption>
+            <div class="table-container">
 
-    <thead>
-        <tr>
-            <th scope="col" colspan="2">Planet Group</th>
-            <th scope="col">Name</th>
-            <th scope="col">Mass (10²⁴ kg)</th>
-            <th scope="col">Diameter (km)</th>
-            <th scope="col">Density (kg/m³)</th>
-            <th scope="col">Gravity (m/s²)</th>
-        </tr>
-    </thead>
+                <table>
 
-    <tbody>
-        <tr>
-            <th scope="rowgroup" rowspan="4" colspan="2">
-                Terrestrial Planets
-            </th>
-            <th scope="row">Mercury</th>
-            <td>0.330</td><td>4,879</td><td>5,429</td><td>3.7</td>
-        </tr>
-        <tr>
-            <th scope="row">Venus</th>
-            <td>4.87</td><td>12,104</td><td>5,243</td><td>8.9</td>
-        </tr>
-        <tr>
-            <th scope="row">Earth</th>
-            <td>5.97</td><td>12,756</td><td>5,514</td><td>9.8</td>
-        </tr>
-        <tr>
-            <th scope="row">Mars</th>
-            <td>0.642</td><td>6,792</td><td>3,934</td><td>3.7</td>
-        </tr>
+                    <caption>Planetary Facts from NASA</caption>
 
-        <tr>
-            <th scope="rowgroup" rowspan="4">Jovian Planets</th>
-            <th scope="rowgroup" rowspan="2">Gas Giants</th>
-            <th scope="row">Jupiter</th>
-            <td>1898</td><td>142,984</td><td>1,326</td><td>23.1</td>
-        </tr>
-        <tr>
-            <th scope="row">Saturn</th>
-            <td>568</td><td>120,536</td><td>687</td><td>9.0</td>
-        </tr>
-        <tr>
-            <th scope="rowgroup" rowspan="2">Ice Giants</th>
-            <th scope="row">Uranus</th>
-            <td>86.8</td><td>51,118</td><td>1,270</td><td>8.7</td>
-        </tr>
-        <tr>
-            <th scope="row">Neptune</th>
-            <td>102</td><td>49,528</td><td>1,638</td><td>11.0</td>
-        </tr>
+                    <thead>
+                        <tr>
+                            <th scope="col">Planet Group</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Mass (10²⁴ kg)</th>
+                            <th scope="col">Diameter (km)</th>
+                            <th scope="col">Density (kg/m³)</th>
+                            <th scope="col">Gravity (m/s²)</th>
+                        </tr>
+                    </thead>
 
-        <tr>
-            <th scope="rowgroup" colspan="2">Dwarf Planets</th>
-            <th scope="row">Pluto</th>
-            <td>0.0130</td><td>2,376</td><td>1,850</td><td>0.6</td>
-        </tr>
-    </tbody>
-</table>
-    </div>
+                    <!-- Terrestrial Planets -->
+                    <tbody>
+                        <tr>
+                            <th scope="rowgroup" rowspan="4">
+                                Terrestrial Planets
+                            </th>
+                            <th scope="row">Mercury</th>
+                            <td>0.330</td>
+                            <td>4,879</td>
+                            <td>5,429</td>
+                            <td>3.7</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Venus</th>
+                            <td>4.87</td>
+                            <td>12,104</td>
+                            <td>5,243</td>
+                            <td>8.9</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Earth</th>
+                            <td>5.97</td>
+                            <td>12,756</td>
+                            <td>5,514</td>
+                            <td>9.8</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Mars</th>
+                            <td>0.642</td>
+                            <td>6,792</td>
+                            <td>3,934</td>
+                            <td>3.7</td>
+                        </tr>
+                    </tbody>
+
+                    <!-- Gas Giants -->
+                    <tbody>
+                        <tr>
+                            <th scope="rowgroup" rowspan="2">
+                                Jovian - Gas Giants
+                            </th>
+                            <th scope="row">Jupiter</th>
+                            <td>1898</td>
+                            <td>142,984</td>
+                            <td>1,326</td>
+                            <td>23.1</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Saturn</th>
+                            <td>568</td>
+                            <td>120,536</td>
+                            <td>687</td>
+                            <td>9.0</td>
+                        </tr>
+                    </tbody>
+
+                    <!-- Ice Giants -->
+                    <tbody>
+                        <tr>
+                            <th scope="rowgroup" rowspan="2">
+                                Jovian - Ice Giants
+                            </th>
+                            <th scope="row">Uranus</th>
+                            <td>86.8</td>
+                            <td>51,118</td>
+                            <td>1,270</td>
+                            <td>8.7</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Neptune</th>
+                            <td>102</td>
+                            <td>49,528</td>
+                            <td>1,638</td>
+                            <td>11.0</td>
+                        </tr>
+                    </tbody>
+
+                    <!-- Dwarf Planets -->
+                    <tbody>
+                        <tr>
+                            <th scope="rowgroup">Dwarf Planets</th>
+                            <th scope="row">Pluto</th>
+                            <td>0.0130</td>
+                            <td>2,376</td>
+                            <td>1,850</td>
+                            <td>0.6</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
         <hr>
 
         <!-- Contact Form -->
         <section class="contact-section" id="contact">
+
             <h2>Contact Us</h2>
 
             <p>
-    Interested in learning more about space, astronomy,
-    or planetary data? Reach out and we'll get back to you.
-</p>
+                Interested in learning more about space, astronomy,
+                or planetary data? Reach out and we'll get back to you.
+            </p>
 
-<form action="#" method="post">
+            <form action="#" method="post">
 
-    <label for="fullname">Full Name*</label><br>
-    <input type="text" id="fullname" name="fullname"
-           minlength="10" maxlength="20" required>
-    <br><br>
+                <label for="fullname">Full Name*</label><br>
 
-    <label for="email">Email*</label><br>
-    <input type="email" id="email" name="email" required>
-    <br><br>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    minlength="10"
+                    maxlength="20"
+                    autocomplete="name"
+                    required>
 
-    <label for="city">City*</label><br>
-    <select id="city" name="city" required>
-        <option value="">Choose city</option>
-        <option>Port Harcourt</option>
-        <option>Rumuokoro</option>
-        <option>Choba</option>
-        <option>Rumuola</option>
-        <option>Eleme</option>
-        <option>Oyigbo</option>
-        <option>Rumuodumaya</option>
-        <option>Trans Amadi</option>
-        <option>Diobu</option>
-        <option>Eliozu</option>
-    </select>
-    <br><br>
+                <br><br>
 
-    <label for="phone">Phone Number*</label><br>
-    <input type="tel" id="phone" name="phone"
-           maxlength="11" pattern="[0-9]{11}" required>
-    <br><br>
+                <label for="email">Email*</label><br>
 
-    <label for="message">Message*</label><br>
-    <textarea id="message" name="message"
-              maxlength="100" required></textarea>
-    <p>100 characters maximum.</p>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required>
 
-    <fieldset>
-        <legend>How should we contact you?</legend>
+                <br><br>
 
-        <input type="radio" id="phone-contact"
-               name="contact-method" value="Phone" required>
-        <label for="phone-contact">Phone</label>
+                <label for="city">City*</label><br>
 
-        <input type="radio" id="email-contact"
-               name="contact-method" value="Email">
-        <label for="email-contact">Email</label>
+                <select id="city" name="city" required>
 
-        <input type="radio" id="both-contact"
-               name="contact-method" value="Both">
-        <label for="both-contact">Both</label>
-    </fieldset>
+                    <option value="">Choose city</option>
+                    <option value="Port Harcourt">Port Harcourt</option>
+                    <option value="Rumuokoro">Rumuokoro</option>
+                    <option value="Choba">Choba</option>
+                    <option value="Rumuola">Rumuola</option>
+                    <option value="Eleme">Eleme</option>
+                    <option value="Oyigbo">Oyigbo</option>
+                    <option value="Rumuodumaya">Rumuodumaya</option>
+                    <option value="Trans Amadi">Trans Amadi</option>
+                    <option value="Diobu">Diobu</option>
+                    <option value="Eliozu">Eliozu</option>
 
-    <fieldset>
-        <legend>How did you hear about us?</legend>
+                </select>
 
-        <input type="checkbox" id="friend"
-               name="source" value="Friend">
-        <label for="friend">Friend</label>
+                <br><br>
 
-        <input type="checkbox" id="academy"
-               name="source" value="TS Academy">
-        <label for="academy">TS Academy</label>
+                <label for="phone">Phone Number*</label><br>
 
-        <input type="checkbox" id="others"
-               name="source" value="Others">
-        <label for="others">Others</label>
-    </fieldset>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    maxlength="11"
+                    pattern="[0-9]{11}"
+                    inputmode="numeric"
+                    autocomplete="tel"
+                    aria-describedby="phone-help"
+                    required>
 
-    <br>
-    <button type="submit">Submit</button>
+                <small id="phone-help">
+                    Enter an 11-digit phone number.
+                </small>
 
-</form>
+                <br><br>
+
+                <label for="message">Message*</label><br>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    maxlength="100"
+                    aria-describedby="message-help"
+                    required></textarea>
+
+                <p id="message-help">
+                    100 characters maximum.
+                </p>
+
+                <fieldset>
+
+                    <legend>How should we contact you?</legend>
+
+                    <input
+                        type="radio"
+                        id="phone-contact"
+                        name="contact-method"
+                        value="Phone"
+                        required>
+
+                    <label for="phone-contact">Phone</label>
+
+                    <input
+                        type="radio"
+                        id="email-contact"
+                        name="contact-method"
+                        value="Email">
+
+                    <label for="email-contact">Email</label>
+
+                    <input
+                        type="radio"
+                        id="both-contact"
+                        name="contact-method"
+                        value="Both">
+
+                    <label for="both-contact">Both</label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>How did you hear about us? (Optional)</legend>
+
+                    <input
+                        type="checkbox"
+                        id="friend"
+                        name="source"
+                        value="Friend">
+
+                    <label for="friend">Friend</label>
+
+                    <input
+                        type="checkbox"
+                        id="academy"
+                        name="source"
+                        value="TS Academy">
+
+                    <label for="academy">TS Academy</label>
+
+                    <input
+                        type="checkbox"
+                        id="others"
+                        name="source"
+                        value="Others">
+
+                    <label for="others">Others</label>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
         </section>
 
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
-        <h3>About</h3>
 
-<ul>
-    <li><a href="#">Planetary Facts</a></li>
-    <li><a href="#">Gallery</a></li>
-    <li><a href="#">World Records</a></li>
-    <li><a href="#">Guides</a></li>
-</ul>
+        <h2>About</h2>
 
-<hr>
+        <ul>
+            <li><a href="#">Planetary Facts</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">World Records</a></li>
+            <li><a href="#">Guides</a></li>
+        </ul>
 
-<p>
-    &copy; 2026 Your Name. Designed by Amasaka.
-    All rights reserved.
-</p>
+        <hr>
 
-<a href="#">Privacy Policy</a>
-<a href="#">Terms & Conditions</a>
+        <p>
+            &copy; 2026 Your Name. Designed by Amasaka.
+            All rights reserved.
+        </p>
+
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+
     </footer>
 
 </body>
