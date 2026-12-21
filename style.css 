@@ -1,4 +1,7 @@
-/* GLOBAL STYLES */
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
 
 * {
     box-sizing: border-box;
@@ -42,7 +45,10 @@ video {
     height: auto;
 }
 
-/* HEADER */
+
+/* ========================================
+   HEADER
+======================================== */
 
 .site-header {
     display: flex;
@@ -62,7 +68,10 @@ video {
     font-weight: 600;
 }
 
-/* HERO SECTION */
+
+/* ========================================
+   HERO SECTION
+======================================== */
 
 .hero-section {
     padding: 65px 4.5%;
@@ -98,7 +107,10 @@ video {
     text-underline-offset: 3px;
 }
 
-/* VIDEO AND IMAGE SECTIONS */
+
+/* ========================================
+   VIDEO AND IMAGE SECTIONS
+======================================== */
 
 .video-section,
 .image-section {
@@ -161,7 +173,10 @@ video {
     color: #666666;
 }
 
-/* SECTION DIVIDERS */
+
+/* ========================================
+   SECTION DIVIDERS
+======================================== */
 
 hr {
     border: 0;
@@ -169,7 +184,10 @@ hr {
     margin: 0;
 }
 
-/* PLANETARY DATA SECTION */
+
+/* ========================================
+   PLANETARY DATA SECTION
+======================================== */
 
 .data-section {
     padding: 45px 4.5%;
@@ -239,7 +257,9 @@ hr {
 }
 
 
-/* CONTACT SECTION */
+/* ========================================
+   CONTACT SECTION
+======================================== */
 
 .contact-section {
     padding: 45px 4.5%;
@@ -349,7 +369,10 @@ hr {
     background-color: #444444;
 }
 
-/* FOOTER */
+
+/* ========================================
+   FOOTER
+======================================== */
 
 .site-footer {
     padding: 35px 4.5% 20px;
@@ -386,6 +409,13 @@ hr {
     text-decoration: underline;
 }
 
+/* FOOTER KEYBOARD ACCESSIBILITY */
+
+.site-footer nav a:focus-visible {
+    outline: 2px solid #222222;
+    outline-offset: 4px;
+}
+
 /* COPYRIGHT */
 
 .site-footer .copyright {
@@ -393,4 +423,4 @@ hr {
     border-top: 1px solid #eeeeee;
     font-size: 11px;
     color: #777777;
-} 
+}
