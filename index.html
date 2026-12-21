@@ -11,6 +11,8 @@
 
 <style>
 
+/* GLOBAL STYLES */
+
 * {
     box-sizing: border-box;
 }
@@ -52,31 +54,6 @@ video {
     max-width: 100%;
     height: auto;
 }
-
-/* TABLE */
-
-.table-container {
-    width: 100%;
-    overflow-x: auto;
-}
-
-table {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 650px;
-}
-
-th,
-td {
-    border: 1px solid black;
-    padding: 10px;
-    text-align: left;
-}
-
-th {
-    text-align: center;
-}
-
 
 /* HEADER */
 
@@ -133,7 +110,6 @@ th {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
-
 
 /* VIDEO AND IMAGE SECTIONS */
 
@@ -204,6 +180,75 @@ hr {
     border: 0;
     border-top: 1px solid #dddddd;
     margin: 0;
+}
+
+/* PLANETARY DATA SECTION */
+
+.data-section {
+    padding: 45px 4.5%;
+}
+
+.data-section h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.data-section p {
+    max-width: 650px;
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+/* TABLE CONTAINER */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* TABLE */
+
+.data-section table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+/* TABLE CAPTION */
+
+.data-section caption {
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 0;
+}
+
+/* TABLE HEADINGS */
+
+.data-section thead {
+    background-color: #f2f2f2;
+}
+
+.data-section th {
+    font-weight: 600;
+}
+
+/* TABLE CELLS */
+
+.data-section th,
+.data-section td {
+    border: 1px solid #dddddd;
+    padding: 12px 10px;
+    text-align: center;
+}
+
+/* TABLE BODY */
+
+.data-section tbody tr:nth-child(even) {
+    background-color: #fafafa;
 }
 
 </style>
