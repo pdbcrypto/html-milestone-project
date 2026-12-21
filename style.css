@@ -423,3 +423,110 @@ hr {
     font-size: 11px;
     color: #777777;
 }
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* TABLETS AND SMALLER SCREENS */
+
+@media screen and (max-width: 768px) {
+
+    .hero-section {
+        padding: 50px 5%;
+    }
+
+    .hero-section h2 {
+        font-size: 26px;
+    }
+
+    .video-section,
+    .image-section {
+        padding: 35px 5%;
+    }
+
+    .data-section,
+    .contact-section {
+        padding: 40px 5%;
+    }
+
+    .video-section video,
+    .image-section img {
+        max-width: 100%;
+    }
+
+    .contact-section form {
+        max-width: 100%;
+    }
+
+    .site-footer {
+        padding: 30px 5% 20px;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 13px;
+    }
+
+    .site-header {
+        padding: 14px 5%;
+        gap: 10px;
+    }
+
+    .site-header .logo {
+        font-size: 21px;
+    }
+
+    .site-header h1 {
+        font-size: 14px;
+    }
+
+    .hero-section {
+        padding: 40px 5%;
+    }
+
+    .hero-section h2 {
+        font-size: 25px;
+    }
+
+    .hero-section p {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .video-section,
+    .image-section {
+        padding: 30px 5%;
+    }
+
+    .video-section h2,
+    .image-section h2 {
+        font-size: 18px;
+    }
+
+    .data-section h2,
+    .contact-section h2 {
+        font-size: 20px;
+    }
+
+    .data-section table {
+        min-width: 700px;
+    }
+
+    .contact-section fieldset label {
+        margin-right: 10px;
+    }
+
+    .site-footer nav {
+        gap: 15px;
+    }
+}
